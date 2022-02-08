@@ -16,3 +16,20 @@ teta değeri zaten yerel minimumdaysa o zaman denklemde türev terimi sıfır ol
 .Batch gradient descent: her seferinde gradient descentin tüm eğitim kümesine bakmak 
 .prediction=data matrix + parameters
 
+. Feature Scaling: x_1 x_2 gibi birden fazla değişkenle ilgilendiğimizde değişkenlerimizin çok ayrık değerleri olabilir. Bu da J(teta) nın teta değerlerine göre çizilen grafiğinde minmuma giden yolları uzatabilir ve salınımı arttırabilir. Bunu istemediğimizden x değerlerini direk almak yerine şu formüle dökebiliriz. 
+x_i := (x_i - mü_i) / s_i  
+x_i = verilen değer örneğin bina boyutu
+mü_i= ortalama değer
+s_i= tüm verilerin genişliği
+
+.Gradyan inişin sürekli azaldığını teyit etmek için iterations yani tekrarlamaların sayısına teta grafiğine bakmamız gerekir. tekrarlamalar yani minimum noktasına giderken atılan adımlar arttıkça gradyan inişin git gide azalması lazım. Azalmıyorsa alfa değeri çok büyük seçilmiş olabilir. Alfa adımlarımızın büyüklüğüydü. if your learning rate alpha is small enough, then J(theta) should decrease on every iteration. 
+
+Polynomial Regression
+Our hypothesis function need not be linear (a straight line) if that does not fit the data well.
+
+NORMAL Equation method:
+
+θ=(X^T X)^(-1) X^T y
+
+
+
